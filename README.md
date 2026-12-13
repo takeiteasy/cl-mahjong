@@ -2,7 +2,11 @@
 
 Mahjong rules engine for Common Lisp. A whole variant (tiles, wall, hand shapes, yaku, scoring, game flow) is defined in a DSL, and every definition can inherit from another.
 
+> [!WARNING]
 > **Work in progress.** The API will change before v1. Riichi plays end to end and passes the [validation corpus](docs/corpus.md); other variants are not done. See [docs/PLAN.md](docs/PLAN.md).
+
+> [!NOTE]
+> This project was made largely or entirely with AI.
 
 ```lisp
 (let ((game (start-game 'riichi :seed 42)))
